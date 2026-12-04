@@ -357,6 +357,7 @@ Yes, including Aqar and Wasalt for property. See the
 
 ## Related repos
 
+- [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors) - five no-code Motory scrapers on Apify, and 54 more for other platforms
 - [aqar-api](https://github.com/happyendpointhq/aqar-api) - Saudi Arabia property listings, district prices and AI search
 - [wasalt-api](https://github.com/happyendpointhq/wasalt-api) - Saudi listings with REGA licences, holiday rentals and Infath auctions
 - [awesome-ecommerce-data-apis](https://github.com/happyendpointhq/awesome-ecommerce-data-apis) - product, pricing and marketplace data APIs
