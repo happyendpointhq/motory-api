@@ -278,6 +278,22 @@ need a recurring export of Saudi car prices rather than API calls,
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish five Motory scrapers on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Motory New Cars Scraper: Trims, Prices and Comparisons](https://apify.com/happyendpoint/motory-new-cars-scraper) | Browse Motory's new-car catalogue, Saudi or Jordanian site, filtered by brand, body type, fuel, year, price or electric range. Get each trim's price, engine, horsepower and installment figures, the companies selling it, make lineups with price ranges, and two-car comparisons. |
+| [Motory Scraper: Used Cars in Saudi Arabia](https://apify.com/happyendpoint/motory-used-cars-scraper) | Find used cars listed on Motory in Jordan and Saudi Arabia. Narrow them by city, make, model, model year, price, fuel, dealer or seller type. Each listing gives price, mileage, year, city, seller and photos; one car can be opened in full, and makes, models and filter counts can be listed. |
+| [Motory Car News & Videos Scraper: Articles, Authors](https://apify.com/happyendpoint/motory-car-news-videos-scraper) | Collect car news and videos from Motory's Saudi and Jordan editorial pages. Search articles by keyword, category, author, tag or make; open an article with its tags and related stories; read author profiles; browse the video library by category, make, model and year. |
+| [Motory Dealers, Offers & Finance Scraper: Showroom Deals](https://apify.com/happyendpoint/motory-dealers-offers-finance-scraper) | Collect Motory's car dealers with showroom city, stock count, phone and WhatsApp numbers and branch locations, brand promotions with start and end dates, finance companies, the fuel price table, and site-wide search results with autocomplete suggestions. |
+| [Motory Saudi Auto Directory Scraper: Garages & Parts Shops](https://apify.com/happyendpoint/motory-saudi-auto-directory-scraper) | List workshops, parts shops, dealers and service centres from Motory's Saudi car directory. Narrow by shop name, district, city, car brand, service, amenity, weekday or official-agent status; open one business or company with its branches, phones, services and hours. |
+
+How the actors, this API and our datasets compare: [Motory scraper guide](https://happyendpoint.com/motory-scraper?utm_source=github&utm_medium=readme&utm_campaign=motory-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can query Motory
